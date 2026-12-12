@@ -1,0 +1,22 @@
+=== Personas y roles — Demostración Role Object ===
+
+--- 1. Ana comienza como Solicitante ---
+Abre: S-101 (Cambio de domicilio)
+Roles activos: [Solicitante]
+
+--- 2. Ana suma los roles Gestor y Supervisor (misma identidad, mismo objeto) ---
+Asigna S-101: true | Asigna S-102: true | Asigna S-103 (excede la carga): false
+Aprueba $3000: true | Aprueba $9000: false
+
+--- 3. Se ejecuta la operación de cada rol activo ---
+  Ana Torres como Solicitante tiene 1 solicitud(es) abierta(s)
+  Ana Torres como Gestor atiende 2 de 2 casos posibles
+  Ana Torres como Supervisor aprueba montos de hasta $5000
+
+--- 4. Quitar el rol Gestor (sin crear ni cambiar clases) ---
+Se quitó Gestor: true | Roles activos: [Solicitante, Supervisor]
+¿Sigue siendo la misma persona? id=1, nombre=Ana Torres
+
+--- 5. Otra persona con un solo rol y un rol duplicado rechazado ---
+Luis: [Gestor] | ¿es Supervisor? false
+Error controlado: Luis Pérez ya tiene el rol Gestor

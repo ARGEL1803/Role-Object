@@ -1,0 +1,1 @@
+OK: Todas las pruebas de Role Object pasaron correctamente.

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 624 452" width="624" height="452" font-family="DejaVu Sans, Arial, Helvetica, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="312.0" y="22.0" font-size="11" text-anchor="middle" fill="#111111" font-weight="bold">Secuencia: una persona con varios roles ejecuta cada uno</text>
+<line x1="78.0" y1="68.0" x2="78.0" y2="396.0" stroke="#999999" stroke-width="1" stroke-dasharray="5,4"/>
+<line x1="252.8" y1="68.0" x2="252.8" y2="396.0" stroke="#999999" stroke-width="1" stroke-dasharray="5,4"/>
+<line x1="411.1" y1="68.0" x2="411.1" y2="396.0" stroke="#999999" stroke-width="1" stroke-dasharray="5,4"/>
+<line x1="546.1" y1="68.0" x2="546.1" y2="396.0" stroke="#999999" stroke-width="1" stroke-dasharray="5,4"/>
+<rect x="30.0" y="42.0" width="96.0" height="26.0" rx="0" fill="#FFF6DC" stroke="#C9A227" stroke-width="1"/>
+<text x="78.0" y="59.0" font-size="9" text-anchor="middle" fill="#111111" font-weight="bold">:Cliente</text>
+<rect x="204.8" y="42.0" width="96.0" height="26.0" rx="0" fill="#FFF6DC" stroke="#C9A227" stroke-width="1"/>
+<text x="252.8" y="59.0" font-size="9" text-anchor="middle" fill="#111111" font-weight="bold">ana : Persona</text>
+<rect x="363.1" y="42.0" width="96.0" height="26.0" rx="0" fill="#FFF6DC" stroke="#C9A227" stroke-width="1"/>
+<text x="411.1" y="59.0" font-size="9" text-anchor="middle" fill="#111111" font-weight="bold">:Gestor</text>
+<rect x="498.1" y="42.0" width="96.0" height="26.0" rx="0" fill="#FFF6DC" stroke="#C9A227" stroke-width="1"/>
+<text x="546.1" y="59.0" font-size="9" text-anchor="middle" fill="#111111" font-weight="bold">:Supervisor</text>
+<line x1="78.0" y1="102.0" x2="252.8" y2="102.0" stroke="#333333" stroke-width="1"/>
+<polygon points="252.8,102.0 243.8,98.0 243.8,106.0" fill="#333333" stroke="#333333" stroke-width="1"/>
+<text x="165.4" y="97.0" font-size="8" text-anchor="middle" fill="#222222">agregarRol(new Gestor(2))</text>
+<line x1="78.0" y1="138.0" x2="252.8" y2="138.0" stroke="#333333" stroke-width="1"/>
+<polygon points="252.8,138.0 243.8,134.0 243.8,142.0" fill="#333333" stroke="#333333" stroke-width="1"/>
+<text x="165.4" y="133.0" font-size="8" text-anchor="middle" fill="#222222">agregarRol(new Supervisor(5000))</text>
+<line x1="78.0" y1="174.0" x2="252.8" y2="174.0" stroke="#333333" stroke-width="1"/>
+<polygon points="252.8,174.0 243.8,170.0 243.8,178.0" fill="#333333" stroke="#333333" stroke-width="1"/>
+<text x="165.4" y="169.0" font-size="8" text-anchor="middle" fill="#222222">ejecutarRoles()</text>
+<line x1="252.8" y1="210.0" x2="411.1" y2="210.0" stroke="#333333" stroke-width="1"/>
+<polygon points="411.1,210.0 402.1,206.0 402.1,214.0" fill="#333333" stroke="#333333" stroke-width="1"/>
+<text x="331.9" y="205.0" font-size="8" text-anchor="middle" fill="#222222">ejecutar(ana)</text>
+<line x1="411.1" y1="246.0" x2="252.8" y2="246.0" stroke="#333333" stroke-width="1" stroke-dasharray="5,4"/>
+<line x1="252.8" y1="246.0" x2="260.8" y2="242.0" stroke="#333333" stroke-width="1"/>
+<line x1="252.8" y1="246.0" x2="260.8" y2="250.0" stroke="#333333" stroke-width="1"/>
+<text x="331.9" y="241.0" font-size="8" text-anchor="middle" fill="#222222">Ana ... como Gestor atiende ...</text>
+<line x1="252.8" y1="282.0" x2="546.1" y2="282.0" stroke="#333333" stroke-width="1"/>
+<polygon points="546.1,282.0 537.1,278.0 537.1,286.0" fill="#333333" stroke="#333333" stroke-width="1"/>
+<text x="399.4" y="277.0" font-size="8" text-anchor="middle" fill="#222222">ejecutar(ana)</text>
+<line x1="546.1" y1="318.0" x2="252.8" y2="318.0" stroke="#333333" stroke-width="1" stroke-dasharray="5,4"/>
+<line x1="252.8" y1="318.0" x2="260.8" y2="314.0" stroke="#333333" stroke-width="1"/>
+<line x1="252.8" y1="318.0" x2="260.8" y2="322.0" stroke="#333333" stroke-width="1"/>
+<text x="399.4" y="313.0" font-size="8" text-anchor="middle" fill="#222222">Ana ... como Supervisor aprueba ...</text>
+<line x1="252.8" y1="354.0" x2="78.0" y2="354.0" stroke="#333333" stroke-width="1" stroke-dasharray="5,4"/>
+<line x1="78.0" y1="354.0" x2="86.0" y2="350.0" stroke="#333333" stroke-width="1"/>
+<line x1="78.0" y1="354.0" x2="86.0" y2="358.0" stroke="#333333" stroke-width="1"/>
+<text x="165.4" y="349.0" font-size="8" text-anchor="middle" fill="#222222">resultados de cada rol</text>
+<rect x="165.2" y="410.0" width="293.8" height="26.0" rx="0" fill="#EAF6EE" stroke="#2A7F62" stroke-width="1"/>
+<text x="312.0" y="427.0" font-size="8" text-anchor="middle" fill="#222222">La identidad (ana) es la misma; solo cambian los roles asignados.</text>
+</svg>
